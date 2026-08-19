@@ -37,7 +37,7 @@ It's a pocket size gaming console consist of one tactile button that can be conf
 
 <div align="center">
 
-<img width="1299" height="838" alt="pcb" src="https://github.com/user-attachments/assets/9a498c57-fc0a-45d4-bb76-8dcd99238cc5" />
+<img width="1299" height="838" alt="pcb" src="https://github.com/user-attachments/assets/4acb7764-3cd0-46ca-af10-17bc2ab96ae6" />
 
 </div>
 
