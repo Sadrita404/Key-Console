@@ -54,7 +54,7 @@ A complete breakdown of all hardware components, pricing, and supplier sources r
 | **OLED 0.96" (I2C Blue)** | System display | 2 | $3.94 | Robu | [Robu.in](https://robu.in/product/4pin-oled-display-module-blue-color/) |
 | **400mAh 3.7V Micro LiPo** | Power supply | 2 | $4.00 | Robu | [Robu.in](https://robu.in/product/nova-303040-400mah-3-7v-micro-lipo-battery-pack/) |
 | **Slide Switch** | Power toggle | 10 | $0.20 | Robu | [Robu.in](https://robu.in/product/1-month-warranty-255/) |
-| **2-Pin Connector** | Connection set | 1 | $2.00 | Robu | Robu |
+| **2-Pin Connector** | Connection set | 1 | $2.00 | Robu | [Robu.in](https://robu.in/product/200pcs-sm-type-2-54-terminal-connector-kit/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWfZ2mYmii2USnEMQ98Oe9FQ_&gclid=CjwKCAjwqJXUBhBNEiwA8BgG7nwILlp1x5jHxZHcA-tP3Uy2s9P7P5BJBeFpaqrgJBtCXKbiXVsXlhoCF3kQAvD_BwE) |
 | **Keychain Clip** | Hardware mounting / Attachment | 1 | $2.60 | Amazon | [Amazon.in](https://www.amazon.in/gp/product/B0GQTX42D6/) |
 | **Dupont Cable (2-Pin F-F)** | Battery connection cable | 2 | $0.50 | Robu | [Robu.in](https://robu.in/product/2pin-254mm-twist-female-to-female-dupont-cable/) |
 
